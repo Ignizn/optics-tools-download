@@ -1,9 +1,9 @@
 # Optics Tools: download
 
-The Windows installer of the Optics Tools: six tools for lens design behind one window. They take a lens from
-its first numbers to its drawings: wavelengths and weights for the band, field points for the sensor, exposure
+The Windows installer of the Optics Tools: nine tools for lens design behind one window. They take a lens from
+its first numbers to its drawings: which lens a star camera needs, the lens itself, wavelengths and weights for the band, field points for the sensor, exposure
 time and limiting magnitude of a camera, glass catalogues by availability, focus drift with temperature,
-tolerances at the lowest cost, and ISO 10110 drawings. OpticStudio (2024 R1, with a licence for the ZOS-API) is
+tolerances at the lowest cost, ISO 10110 drawings and a report of the finished lens. OpticStudio (2024 R1, with a licence for the ZOS-API) is
 only needed for the steps that say so; everything else runs offline from the `.zmx` file.
 
 This page holds the installer only. The installer is locked: it asks for a password, and the files inside it
